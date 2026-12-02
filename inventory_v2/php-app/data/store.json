@@ -1,0 +1,77 @@
+{
+    "meta": {
+        "next_shop_id": 2,
+        "next_user_id": 2,
+        "next_product_id": 5,
+        "next_txn_id": 1
+    },
+    "shops": [
+        {
+            "id": 1,
+            "name": "Demo Local Mart",
+            "join_code": "SHOP-SFDX8K",
+            "theme": "slate",
+            "created_at": "2026-12-02 07:52:18"
+        }
+    ],
+    "users": [
+        {
+            "id": 1,
+            "shop_id": 1,
+            "name": "Guest Owner",
+            "email": "guest.owner@demo.local",
+            "password_hash": "!",
+            "role": "Admin",
+            "status": "Active",
+            "created_at": "2026-12-02 07:52:18",
+            "updated_at": "2026-12-02 07:52:18"
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "shop_id": 1,
+            "sku": "PROD-1001",
+            "name": "Wireless Mechanical Keyboard",
+            "category": "Electronics",
+            "cost_price": 50,
+            "selling_price": 89.99,
+            "stock": 42,
+            "low_stock_threshold": 10
+        },
+        {
+            "id": 2,
+            "shop_id": 1,
+            "sku": "PROD-1002",
+            "name": "Ergonomic Wireless Mouse",
+            "category": "Electronics",
+            "cost_price": 20,
+            "selling_price": 45,
+            "stock": 5,
+            "low_stock_threshold": 10
+        },
+        {
+            "id": 3,
+            "shop_id": 1,
+            "sku": "PROD-1003",
+            "name": "USB-C Charging Cable (2m)",
+            "category": "Accessories",
+            "cost_price": 5,
+            "selling_price": 12.5,
+            "stock": 15,
+            "low_stock_threshold": 5
+        },
+        {
+            "id": 4,
+            "shop_id": 1,
+            "sku": "PROD-1004",
+            "name": "Sage Cold Brew Tumbler",
+            "category": "Beverages",
+            "cost_price": 12,
+            "selling_price": 24,
+            "stock": 28,
+            "low_stock_threshold": 8
+        }
+    ],
+    "transactions": []
+}

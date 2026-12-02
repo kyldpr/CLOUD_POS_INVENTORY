@@ -1,0 +1,223 @@
+{
+    "shop_id": 1,
+    "meta": {
+        "next_product_id": 5,
+        "next_txn_id": 12
+    },
+    "users": [
+        {
+            "id": 1,
+            "shop_id": 1,
+            "name": "Guest Owner",
+            "email": "guest.owner@demo.local",
+            "password_hash": "!",
+            "role": "Admin",
+            "status": "Active",
+            "created_at": "2026-12-02 07:52:18",
+            "updated_at": "2026-12-02 07:52:18"
+        },
+        {
+            "id": 2,
+            "shop_id": 1,
+            "name": "Guest Employee",
+            "email": "guest.staff@demo.local",
+            "password_hash": "!",
+            "role": "Employee",
+            "status": "Active",
+            "created_at": "2026-12-02 08:27:55",
+            "updated_at": "2026-12-02 08:27:55"
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "shop_id": 1,
+            "sku": "PROD-1001",
+            "name": "Wireless Mechanical Keyboard",
+            "category": "Electronics",
+            "cost_price": 50,
+            "selling_price": 89.99,
+            "stock": 41,
+            "low_stock_threshold": 10
+        },
+        {
+            "id": 2,
+            "shop_id": 1,
+            "sku": "PROD-1002",
+            "name": "Ergonomic Wireless Mouse",
+            "category": "Electronics",
+            "cost_price": 20,
+            "selling_price": 45,
+            "stock": 0,
+            "low_stock_threshold": 10
+        },
+        {
+            "id": 3,
+            "shop_id": 1,
+            "sku": "PROD-1003",
+            "name": "USB-C Charging Cable (2m)",
+            "category": "Accessories",
+            "cost_price": 5,
+            "selling_price": 12.5,
+            "stock": 14,
+            "low_stock_threshold": 5
+        },
+        {
+            "id": 4,
+            "shop_id": 1,
+            "sku": "PROD-1004",
+            "name": "Sage Cold Brew Tumbler",
+            "category": "Beverages",
+            "cost_price": 12,
+            "selling_price": 24,
+            "stock": 18,
+            "low_stock_threshold": 8
+        }
+    ],
+    "transactions": [
+        {
+            "seq": 1,
+            "shop_id": 1,
+            "id": "TXN-DEMO01",
+            "user_id": 2,
+            "item": "Wireless Mechanical Keyboard",
+            "qty": 2,
+            "cost_price": 50,
+            "selling_price": 89.99,
+            "amount_paid": 179.98,
+            "created_at": "2026-12-02",
+            "created_time": "08:27:55"
+        },
+        {
+            "seq": 2,
+            "shop_id": 1,
+            "id": "TXN-DEMO02",
+            "user_id": 2,
+            "item": "Sage Cold Brew Tumbler",
+            "qty": 3,
+            "cost_price": 12,
+            "selling_price": 24,
+            "amount_paid": 72,
+            "created_at": "2026-12-02",
+            "created_time": "08:27:55"
+        },
+        {
+            "seq": 3,
+            "shop_id": 1,
+            "id": "TXN-DEMO03",
+            "user_id": 1,
+            "item": "Ergonomic Wireless Mouse",
+            "qty": 2,
+            "cost_price": 20,
+            "selling_price": 45,
+            "amount_paid": 90,
+            "created_at": "2026-12-02",
+            "created_time": "08:27:55"
+        },
+        {
+            "seq": 4,
+            "shop_id": 1,
+            "id": "TXN-683AF8",
+            "user_id": 1,
+            "item": "Sage Cold Brew Tumbler",
+            "qty": 5,
+            "cost_price": 12,
+            "selling_price": 24,
+            "amount_paid": 120,
+            "created_at": "2026-12-02",
+            "created_time": "08:30:41"
+        },
+        {
+            "seq": 5,
+            "shop_id": 1,
+            "id": "TXN-3E2EC8",
+            "user_id": 1,
+            "item": "Sage Cold Brew Tumbler",
+            "qty": 1,
+            "cost_price": 12,
+            "selling_price": 24,
+            "amount_paid": 24,
+            "created_at": "2026-12-02",
+            "created_time": "08:30:48"
+        },
+        {
+            "seq": 6,
+            "shop_id": 1,
+            "id": "TXN-B72A09",
+            "user_id": 1,
+            "item": "Ergonomic Wireless Mouse",
+            "qty": 1,
+            "cost_price": 20,
+            "selling_price": 45,
+            "amount_paid": 45,
+            "created_at": "2026-12-02",
+            "created_time": "08:30:48"
+        },
+        {
+            "seq": 7,
+            "shop_id": 1,
+            "id": "TXN-ED7FE6",
+            "user_id": 1,
+            "item": "Wireless Mechanical Keyboard",
+            "qty": 1,
+            "cost_price": 50,
+            "selling_price": 89.99,
+            "amount_paid": 89.99,
+            "created_at": "2026-12-02",
+            "created_time": "08:30:48"
+        },
+        {
+            "seq": 8,
+            "shop_id": 1,
+            "id": "TXN-43518F",
+            "user_id": 1,
+            "item": "USB-C Charging Cable (2m)",
+            "qty": 1,
+            "cost_price": 5,
+            "selling_price": 12.5,
+            "amount_paid": 12.5,
+            "created_at": "2026-12-02",
+            "created_time": "08:30:48"
+        },
+        {
+            "seq": 9,
+            "shop_id": 1,
+            "id": "TXN-A0E801",
+            "user_id": 1,
+            "item": "Ergonomic Wireless Mouse",
+            "qty": 3,
+            "cost_price": 20,
+            "selling_price": 45,
+            "amount_paid": 135,
+            "created_at": "2026-12-02",
+            "created_time": "08:30:55"
+        },
+        {
+            "seq": 10,
+            "shop_id": 1,
+            "id": "TXN-C389CD",
+            "user_id": 1,
+            "item": "Sage Cold Brew Tumbler",
+            "qty": 4,
+            "cost_price": 12,
+            "selling_price": 24,
+            "amount_paid": 96,
+            "created_at": "2026-12-02",
+            "created_time": "08:31:02"
+        },
+        {
+            "seq": 11,
+            "shop_id": 1,
+            "id": "TXN-363F68",
+            "user_id": 1,
+            "item": "Ergonomic Wireless Mouse",
+            "qty": 1,
+            "cost_price": 20,
+            "selling_price": 45,
+            "amount_paid": 45,
+            "created_at": "2026-12-02",
+            "created_time": "12:53:59"
+        }
+    ],
+    "calendar_events": []
+}

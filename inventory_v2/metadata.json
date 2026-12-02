@@ -1,0 +1,6 @@
+{
+  "name": "CLOUDSPACEPH Inventory & POS",
+  "description": "Point of Sale and Inventory Management System with animated login and registration, Apache .htaccess routing, and secure database connectivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
